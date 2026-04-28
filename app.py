@@ -1,2 +1,2 @@
 def greet():
-    return "helo"
+    return "hello"
